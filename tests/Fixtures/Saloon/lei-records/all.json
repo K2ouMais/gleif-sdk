@@ -1,0 +1,24 @@
+{
+    "statusCode": 200,
+    "headers": {
+        "date": "Fri, 11 Dec 2026 16:46:59 GMT",
+        "content-type": "application\/vnd.api+json",
+        "transfer-encoding": "chunked",
+        "cache-control": "private, must-revalidate",
+        "pragma": "no-cache",
+        "expires": "-1",
+        "content-security-policy": "default-src 'self' 'unsafe-inline' https:\/\/*.gleif.org;",
+        "x-content-security": "default-src 'self' 'unsafe-inline' https:\/\/*.gleif.org;",
+        "x-webkit-csp": "default-src 'self' 'unsafe-inline' https:\/\/*.gleif.org;",
+        "strict-transport-security": "max-age=63072000; includeSubdomains; preload",
+        "x-frame-options": "SAMEORIGIN",
+        "x-content-type-options": "nosniff",
+        "x-permitted-cross-domain-policies": "none",
+        "x-robots-tag": "all",
+        "x-download-options": "noopen",
+        "set-cookie": "DYNSRV=; Expires=Thu, 01-Jan-1970 00:00:01 GMT; path=\/",
+        "alt-svc": "h3=\":443\"; ma=60"
+    },
+    "data": "{\"meta\":{\"goldenCopy\":{\"publishDate\":\"2026-12-11T08:00:00Z\"},\"pagination\":{\"currentPage\":1,\"perPage\":1,\"from\":1,\"to\":1,\"total\":3525039,\"lastPage\":3525039}},\"links\":{\"first\":\"https:\\\/\\\/api.gleif.org\\\/api\\\/v1\\\/lei-records?page%5Bnumber%5D=1&page%5Bsize%5D=1\",\"next\":\"https:\\\/\\\/api.gleif.org\\\/api\\\/v1\\\/lei-records?page%5Bnumber%5D=2&page%5Bsize%5D=1\",\"last\":\"https:\\\/\\\/api.gleif.org\\\/api\\\/v1\\\/lei-records?page%5Bnumber%5D=3525039&page%5Bsize%5D=1\"},\"data\":[{\"type\":\"lei-records\",\"id\":\"335800DK3IWOB6B0VH93\",\"attributes\":{\"lei\":\"335800DK3IWOB6B0VH93\",\"entity\":{\"legalName\":{\"name\":\"PURMA GROUP DEVELOPERS\",\"language\":\"en\"},\"otherNames\":[],\"transliteratedOtherNames\":[],\"legalAddress\":{\"language\":\"en\",\"addressLines\":[\"GROUND FLOOR, CITY SURVEY NO 1829\\\/48-49, PLOT NO 48-49, DUNGRA VAPI\"],\"addressNumber\":null,\"addressNumberWithinBuilding\":null,\"mailRouting\":null,\"city\":\"VALSAD\",\"region\":\"IN-GJ\",\"country\":\"IN\",\"postalCode\":\"396195\"},\"headquartersAddress\":{\"language\":\"en\",\"addressLines\":[\"GROUND FLOOR, CITY SURVEY NO 1829\\\/48-49, PLOT NO 48-49, DUNGRA VAPI\"],\"addressNumber\":null,\"addressNumberWithinBuilding\":null,\"mailRouting\":null,\"city\":\"VALSAD\",\"region\":\"IN-GJ\",\"country\":\"IN\",\"postalCode\":\"396195\"},\"registeredAt\":{\"id\":\"RA000754\",\"other\":null},\"registeredAs\":\"24ABFFP3597D1Z6\",\"jurisdiction\":\"IN\",\"category\":\"GENERAL\",\"legalForm\":{\"id\":\"A0PS\",\"other\":null},\"associatedEntity\":{\"lei\":null,\"name\":null},\"status\":\"ACTIVE\",\"expiration\":{\"date\":null,\"reason\":null},\"successorEntity\":{\"lei\":null,\"name\":null},\"successorEntities\":[],\"creationDate\":\"2024-04-04T18:30:00Z\",\"subCategory\":null,\"otherAddresses\":[],\"eventGroups\":[]},\"registration\":{\"initialRegistrationDate\":\"2026-12-11T07:30:14Z\",\"lastUpdateDate\":\"2026-12-11T07:30:14Z\",\"status\":\"ISSUED\",\"nextRenewalDate\":\"2027-12-10T18:30:00Z\",\"managingLou\":\"335800FVH4MOKZS9VH40\",\"corroborationLevel\":\"FULLY_CORROBORATED\",\"validatedAt\":{\"id\":\"RA000754\",\"other\":null},\"validatedAs\":\"24ABFFP3597D1Z6\",\"otherValidationAuthorities\":[]},\"bic\":null,\"mic\":null,\"ocid\":null,\"qcc\":null,\"gem\":null,\"permid\":null,\"openSupplyHub\":null,\"spglobal\":null,\"conformityFlag\":null},\"relationships\":{\"managing-lou\":{\"links\":{\"related\":\"https:\\\/\\\/api.gleif.org\\\/api\\\/v1\\\/lei-records\\\/335800DK3IWOB6B0VH93\\\/managing-lou\"}},\"lei-issuer\":{\"links\":{\"related\":\"https:\\\/\\\/api.gleif.org\\\/api\\\/v1\\\/lei-records\\\/335800DK3IWOB6B0VH93\\\/lei-issuer\"}},\"field-modifications\":{\"links\":{\"related\":\"https:\\\/\\\/api.gleif.org\\\/api\\\/v1\\\/lei-records\\\/335800DK3IWOB6B0VH93\\\/field-modifications\"}},\"direct-parent\":{\"links\":{\"reporting-exception\":\"https:\\\/\\\/api.gleif.org\\\/api\\\/v1\\\/lei-records\\\/335800DK3IWOB6B0VH93\\\/direct-parent-reporting-exception\"}},\"ultimate-parent\":{\"links\":{\"reporting-exception\":\"https:\\\/\\\/api.gleif.org\\\/api\\\/v1\\\/lei-records\\\/335800DK3IWOB6B0VH93\\\/ultimate-parent-reporting-exception\"}}},\"links\":{\"self\":\"https:\\\/\\\/api.gleif.org\\\/api\\\/v1\\\/lei-records\\\/335800DK3IWOB6B0VH93\"}}]}",
+    "context": []
+}

@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace K2ouMais\Gleif\Requests\AutoCompletions;
 
 use Saloon\Enums\Method;
@@ -15,9 +17,9 @@ class AutoCompletions extends Request
 
     /**
      * @param  string  $search
-     * Example: Apple
-     * @param  string  $filter
-     * Default: fulltext (Options: 'fulltext', 'owns' or 'ownedBy')
+     *                          Example: Apple
+     * @param  string  $field
+     *                         Default: fulltext (Options: 'fulltext', 'owns' or 'ownedBy')
      */
     public function __construct(string $search, string $field = 'fulltext')
     {

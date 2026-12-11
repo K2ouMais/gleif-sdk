@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace K2ouMais\Gleif\Requests\LeiRecords\Lvl2RelationshipInformation\Parents;
 
 use Saloon\Enums\Method;

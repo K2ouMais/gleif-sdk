@@ -1,0 +1,24 @@
+{
+    "statusCode": 200,
+    "headers": {
+        "date": "Fri, 11 Dec 2026 16:47:00 GMT",
+        "content-type": "application\/vnd.api+json",
+        "transfer-encoding": "chunked",
+        "cache-control": "private, must-revalidate",
+        "pragma": "no-cache",
+        "expires": "-1",
+        "content-security-policy": "default-src 'self' 'unsafe-inline' https:\/\/*.gleif.org;",
+        "x-content-security": "default-src 'self' 'unsafe-inline' https:\/\/*.gleif.org;",
+        "x-webkit-csp": "default-src 'self' 'unsafe-inline' https:\/\/*.gleif.org;",
+        "strict-transport-security": "max-age=63072000; includeSubdomains; preload",
+        "x-frame-options": "SAMEORIGIN",
+        "x-content-type-options": "nosniff",
+        "x-permitted-cross-domain-policies": "none",
+        "x-robots-tag": "all",
+        "x-download-options": "noopen",
+        "set-cookie": "DYNSRV=; Expires=Thu, 01-Jan-1970 00:00:01 GMT; path=\/",
+        "alt-svc": "h3=\":443\"; ma=60"
+    },
+    "data": "{\"meta\":{\"goldenCopy\":{\"publishDate\":\"2026-12-11T08:00:00Z\"}},\"data\":{\"type\":\"lei-records\",\"id\":\"5299000J2N45DDNE4Y28\",\"attributes\":{\"lei\":\"5299000J2N45DDNE4Y28\",\"entity\":{\"legalName\":{\"name\":\"Herausgebergemeinschaft Wertpapier-Mitteilungen Keppler, Lehmann GmbH & Co. KG\",\"language\":\"de\"},\"otherNames\":[],\"transliteratedOtherNames\":[],\"legalAddress\":{\"language\":\"de\",\"addressLines\":[\"Sandweg 94\"],\"addressNumber\":null,\"addressNumberWithinBuilding\":null,\"mailRouting\":null,\"city\":\"Frankfurt am Main\",\"region\":\"DE-HE\",\"country\":\"DE\",\"postalCode\":\"60316\"},\"headquartersAddress\":{\"language\":\"de\",\"addressLines\":[\"Sandweg 94\"],\"addressNumber\":null,\"addressNumberWithinBuilding\":null,\"mailRouting\":null,\"city\":\"Frankfurt am Main\",\"region\":\"DE-HE\",\"country\":\"DE\",\"postalCode\":\"60316\"},\"registeredAt\":{\"id\":\"RA000242\",\"other\":null},\"registeredAs\":\"HRA 15378\",\"jurisdiction\":\"DE\",\"category\":\"GENERAL\",\"legalForm\":{\"id\":\"8Z6G\",\"other\":null},\"associatedEntity\":{\"lei\":null,\"name\":null},\"status\":\"ACTIVE\",\"expiration\":{\"date\":null,\"reason\":null},\"successorEntity\":{\"lei\":null,\"name\":null},\"successorEntities\":[],\"creationDate\":\"2004-11-30T23:00:00Z\",\"subCategory\":null,\"otherAddresses\":[],\"eventGroups\":[{\"groupType\":\"STANDALONE\",\"events\":[{\"validationDocuments\":\"SUPPORTING_DOCUMENTS\",\"effectiveDate\":\"2024-10-20T22:00:00Z\",\"recordedDate\":\"2024-10-21T17:20:18Z\",\"type\":\"CHANGE_HQ_ADDRESS\",\"status\":\"COMPLETED\"}]},{\"groupType\":\"STANDALONE\",\"events\":[{\"validationDocuments\":\"SUPPORTING_DOCUMENTS\",\"effectiveDate\":\"2024-10-20T22:00:00Z\",\"recordedDate\":\"2024-10-21T17:20:18Z\",\"type\":\"CHANGE_LEGAL_ADDRESS\",\"status\":\"COMPLETED\"}]}]},\"registration\":{\"initialRegistrationDate\":\"2013-04-03T11:47:18Z\",\"lastUpdateDate\":\"2026-03-19T16:04:56Z\",\"status\":\"ISSUED\",\"nextRenewalDate\":\"2027-04-14T08:44:35Z\",\"managingLou\":\"5299000J2N45DDNE4Y28\",\"corroborationLevel\":\"FULLY_CORROBORATED\",\"validatedAt\":{\"id\":\"RA000242\",\"other\":null},\"validatedAs\":\"HRA 15378\",\"otherValidationAuthorities\":[]},\"bic\":[\"WMDSDEFFXXX\"],\"mic\":null,\"ocid\":\"de\\\/M1201_HRA15378\",\"qcc\":\"QDE106VWMH\",\"gem\":null,\"permid\":\"4298170018\",\"openSupplyHub\":null,\"spglobal\":[\"34180212\"],\"conformityFlag\":\"CONFORMING\"},\"relationships\":{\"managing-lou\":{\"links\":{\"related\":\"https:\\\/\\\/api.gleif.org\\\/api\\\/v1\\\/lei-records\\\/5299000J2N45DDNE4Y28\\\/managing-lou\"}},\"lei-issuer\":{\"links\":{\"related\":\"https:\\\/\\\/api.gleif.org\\\/api\\\/v1\\\/lei-records\\\/5299000J2N45DDNE4Y28\\\/lei-issuer\"}},\"field-modifications\":{\"links\":{\"related\":\"https:\\\/\\\/api.gleif.org\\\/api\\\/v1\\\/lei-records\\\/5299000J2N45DDNE4Y28\\\/field-modifications\"}},\"direct-parent\":{\"links\":{\"relationship-record\":\"https:\\\/\\\/api.gleif.org\\\/api\\\/v1\\\/lei-records\\\/5299000J2N45DDNE4Y28\\\/direct-parent-relationship\",\"lei-record\":\"https:\\\/\\\/api.gleif.org\\\/api\\\/v1\\\/lei-records\\\/5299000J2N45DDNE4Y28\\\/direct-parent\"}},\"ultimate-parent\":{\"links\":{\"relationship-record\":\"https:\\\/\\\/api.gleif.org\\\/api\\\/v1\\\/lei-records\\\/5299000J2N45DDNE4Y28\\\/ultimate-parent-relationship\",\"lei-record\":\"https:\\\/\\\/api.gleif.org\\\/api\\\/v1\\\/lei-records\\\/5299000J2N45DDNE4Y28\\\/ultimate-parent\"}},\"isins\":{\"links\":{\"related\":\"https:\\\/\\\/api.gleif.org\\\/api\\\/v1\\\/lei-records\\\/5299000J2N45DDNE4Y28\\\/isins\"}}},\"links\":{\"self\":\"https:\\\/\\\/api.gleif.org\\\/api\\\/v1\\\/lei-records\\\/5299000J2N45DDNE4Y28\"}}}",
+    "context": []
+}

@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace K2ouMais\Gleif\Requests\FuzzyCompletions;
 
 use Saloon\Enums\Method;
@@ -15,9 +17,9 @@ class FuzzyCompletions extends Request
 
     /**
      * @param  string  $search
-     * Example: factbook
-     * @param  string  $filter
-     * Default: fulltext (Options: 'entity.legalName', 'fulltext', 'owns' or 'ownedBy')
+     *                          Example: factbook
+     * @param  string  $field
+     *                         Default: fulltext (Options: 'entity.legalName', 'fulltext', 'owns' or 'ownedBy')
      */
     public function __construct(string $search, string $field = 'fulltext')
     {

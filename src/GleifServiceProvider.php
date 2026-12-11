@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace K2ouMais\Gleif;
 
 use Spatie\LaravelPackageTools\Package;
@@ -12,5 +14,10 @@ class GleifServiceProvider extends PackageServiceProvider
         $package
             ->name('gleif-sdk')
             ->hasConfigFile();
+    }
+
+    public function packageRegistered(): void
+    {
+        $this->app->singleton(GleifApi::class, fn (): GleifApi => new GleifApi);
     }
 }

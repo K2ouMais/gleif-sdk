@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace K2ouMais\Gleif\Requests\LeiIssuers;
 
 use Saloon\Enums\Method;
