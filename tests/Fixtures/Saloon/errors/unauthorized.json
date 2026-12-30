@@ -1,0 +1,8 @@
+{
+    "statusCode": 401,
+    "headers": {
+        "content-type": "application/vnd.api+json"
+    },
+    "data": "{\"errors\":[{\"status\":\"401\",\"title\":\"Unauthorized\",\"detail\":\"Unauthorized\"}]}",
+    "context": []
+}

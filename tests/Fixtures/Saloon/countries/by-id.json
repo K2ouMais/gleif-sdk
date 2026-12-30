@@ -1,0 +1,8 @@
+{
+    "statusCode": 200,
+    "headers": {
+        "content-type": "application/vnd.api+json"
+    },
+    "data": "{\"data\":{\"type\":\"countries\",\"id\":\"DE\",\"attributes\":{\"code\":\"DE\",\"name\":\"Germany\"},\"links\":{\"self\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/countries\\/DE\"}}}",
+    "context": []
+}

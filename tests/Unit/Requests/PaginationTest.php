@@ -55,3 +55,78 @@ it('rejects pagination beyond the GLEIF result limit', function (string $request
     expect(fn () => new $requestClass(pageSize: 200, pageNumber: 51))
         ->toThrow(InvalidArgumentException::class, 'The GLEIF API supports at most 10,000 results through pagination.');
 })->with('paginated requests');
+
+it('supports filters, sorting, includes and sparse fieldsets', function () {
+    $pendingRequest = sendRequestWithMock(new AllLeiRecords(
+        pageSize: 50,
+        pageNumber: 2,
+        filters: [
+            'entity.status' => 'ACTIVE',
+            'entity.legalName' => 'Apple',
+            'lei' => ['A', 'B'],
+            'active' => true,
+        ],
+        sort: '-registration.lastUpdateDate',
+        include: ['entity', 'registration'],
+        fields: ['lei-records' => ['lei', 'entity.legalName']],
+    ));
+
+    expect($pendingRequest->getRequest()->query()->all())->toEqual([
+        'page[size]' => 50,
+        'page[number]' => 2,
+        'filter[entity.status]' => 'ACTIVE',
+        'filter[entity.legalName]' => 'Apple',
+        'filter[lei]' => 'A,B',
+        'filter[active]' => 'true',
+        'sort' => '-registration.lastUpdateDate',
+        'include' => 'entity,registration',
+        'fields[lei-records]' => 'lei,entity.legalName',
+    ]);
+});
+
+it('normalizes string includes and fields', function () {
+    $pendingRequest = sendRequestWithMock(new AllLeiRecords(
+        include: 'entity, registration',
+        fields: ['lei-records' => 'lei, entity.legalName'],
+    ));
+
+    expect($pendingRequest->getRequest()->query()->all())->toEqual([
+        'page[size]' => 100,
+        'page[number]' => 1,
+        'include' => 'entity,registration',
+        'fields[lei-records]' => 'lei,entity.legalName',
+    ]);
+});
+
+it('rejects invalid filter, sort, include and field values', function (Closure $factory, string $message) {
+    expect($factory)->toThrow(InvalidArgumentException::class, $message);
+})->with([
+    'empty filter key' => [fn () => new AllLeiRecords(filters: ['' => 'value']), 'Filter keys must be non-empty strings.'],
+    'non scalar filter value' => [fn () => new AllLeiRecords(filters: ['entity' => new stdClass]), 'Filter [entity] values must be scalar or an array of scalars.'],
+    'non scalar filter array item' => [fn () => new AllLeiRecords(filters: ['entity' => [new stdClass]]), 'Filter [entity] values must be scalar.'],
+    'empty sort' => [fn () => new AllLeiRecords(sort: '   '), 'The sort value must not be empty.'],
+    'non string include item' => [fn () => new AllLeiRecords(include: [123]), 'Include values must be strings.'],
+    'non string field item' => [fn () => new AllLeiRecords(fields: ['lei-records' => [123]]), 'Fields for [lei-records] must be strings.'],
+    'invalid field value' => [fn () => new AllLeiRecords(fields: ['lei-records' => 123]), 'Fields for [lei-records] must be a string or an array of strings.'],
+]);
+
+it('creates a copy with another page number', function () {
+    $request = new AllLeiRecords(pageSize: 10, pageNumber: 1);
+    $pageTwo = $request->withPageNumber(2);
+
+    expect($request->pageNumber())->toBe(1)
+        ->and($request->pageSize())->toBe(10)
+        ->and($pageTwo->pageNumber())->toBe(2)
+        ->and($pageTwo->pageSize())->toBe(10)
+        ->and($pageTwo)->not->toBe($request);
+});
+
+it('validates the page number when cloning', function () {
+    $request = new AllLeiRecords(pageSize: 200, pageNumber: 50);
+
+    expect(fn () => $request->withPageNumber(0))
+        ->toThrow(InvalidArgumentException::class, 'The page number must be at least 1.');
+
+    expect(fn () => $request->withPageNumber(51))
+        ->toThrow(InvalidArgumentException::class, 'The GLEIF API supports at most 10,000 results through pagination.');
+});

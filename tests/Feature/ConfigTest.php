@@ -8,6 +8,9 @@ it('loads the default configuration', function () {
         'connect_timeout' => 10,
         'request_timeout' => 30,
         'tries' => 1,
+        'retry_interval' => 100,
+        'use_exponential_backoff' => true,
+        'throw_on_max_tries' => true,
     ]);
 });
 

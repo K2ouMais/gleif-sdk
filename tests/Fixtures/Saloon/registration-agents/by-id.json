@@ -1,0 +1,8 @@
+{
+    "statusCode": 200,
+    "headers": {
+        "content-type": "application/vnd.api+json"
+    },
+    "data": "{\"data\":{\"type\":\"registration-agents\",\"id\":\"5d10d4de691522.63705283\",\"attributes\":{\"name\":\"OeKB\",\"lei\":\"5299000OVRLMF858L016\",\"leiIssuer\":\"5299000J2N45DDNE4Y28\",\"websites\":[\"https:\\/\\/www.oekb.at\\/weitere-serviceangebote\\/lei-service.html\"]},\"links\":{\"self\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/registration-agents\\/5d10d4de691522.63705283\"}}}",
+    "context": []
+}

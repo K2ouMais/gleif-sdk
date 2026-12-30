@@ -4,22 +4,12 @@ declare(strict_types=1);
 
 namespace K2ouMais\Gleif\Requests\EntityLegalForms;
 
-use Saloon\Enums\Method;
-use Saloon\Http\Request;
+use K2ouMais\Gleif\Requests\ByIdRequest;
 
-class EntityLegalFormById extends Request
+class EntityLegalFormById extends ByIdRequest
 {
-    protected Method $method = Method::GET;
-
-    private string $id;
-
-    public function __construct(string $id)
+    protected function endpointTemplate(): string
     {
-        $this->id = $id;
-    }
-
-    public function resolveEndpoint(): string
-    {
-        return '/v1/entity-legal-forms/'.$this->id;
+        return '/v1/entity-legal-forms/{id}';
     }
 }

@@ -4,22 +4,12 @@ declare(strict_types=1);
 
 namespace K2ouMais\Gleif\Requests\LeiIssuers;
 
-use Saloon\Enums\Method;
-use Saloon\Http\Request;
+use K2ouMais\Gleif\Requests\ByIdRequest;
 
-class LeiIssuerById extends Request
+class LeiIssuerById extends ByIdRequest
 {
-    protected Method $method = Method::GET;
-
-    private string $id;
-
-    public function __construct(string $id)
+    protected function endpointTemplate(): string
     {
-        $this->id = $id;
-    }
-
-    public function resolveEndpoint(): string
-    {
-        return '/v1/lei-issuers/'.$this->id;
+        return '/v1/lei-issuers/{id}';
     }
 }

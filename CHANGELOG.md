@@ -2,6 +2,40 @@
 
 All notable changes to `gleif-sdk` will be documented in this file.
 
+## 1.1.0 - 2026-12-30
+
+### Added
+
+- PHP 8.3 support and Laravel 12 support alongside Laravel 13
+- Filter, sort, include and sparse fieldset support for paginated requests
+- `GleifResponse`, `Pagination` and `JsonApiError` response helpers
+- `GleifApi::sendAsGleifResponse()` and `GleifApi::paginate()` pagination iterator
+- `CompletionField` enum and validation for completion requests
+- Retry policy that only retries connection errors, 408, 429 and 5xx responses
+- Configurable `retry_interval`, `use_exponential_backoff` and `throw_on_max_tries` options
+- Validation for timeouts, retry settings and the base URL
+- URL encoding for resource IDs in by-ID requests
+- Recorded Saloon fixtures for all endpoint groups and error responses
+- Expanded unit, feature and fixture tests
+- `SECURITY.md` and `CONTRIBUTING.md`
+- CI matrix for PHP 8.3–8.6 and Laravel 12–13, pinned GitHub Actions, dependency caching and concurrency controls
+
+### Changed
+
+- Minimum PHP version lowered from 8.4 to 8.3
+- Shared `ByIdRequest` and `CompletionRequest` base classes reduce request duplication
+- Versioned `User-Agent` header
+- `packageConfig()` no longer relies on the `config()` helper being available
+- Updated README, UPGRADING and issue templates
+- Updated Dependabot grouping and GitHub Actions versions
+
+### Fixed
+
+- Retries no longer repeat client errors such as 401, 403 and 404
+- Invalid timeout and retry configuration values now throw an `InvalidArgumentException`
+- Resource IDs are URL encoded to prevent path and query injection
+- Standalone usage no longer fails when Laravel is loaded without a booted config repository
+
 ## 1.0.0 - 2026-12-11
 
 ### Added

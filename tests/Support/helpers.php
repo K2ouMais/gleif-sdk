@@ -7,6 +7,7 @@ use Saloon\Http\Faking\MockClient;
 use Saloon\Http\Faking\MockResponse;
 use Saloon\Http\PendingRequest;
 use Saloon\Http\Request;
+use Saloon\Http\Response;
 
 function sendRequestWithMock(Request $request, ?GleifApi $connector = null): PendingRequest
 {
@@ -26,4 +27,15 @@ function sendRequestWithMock(Request $request, ?GleifApi $connector = null): Pen
     }
 
     return $pendingRequest;
+}
+
+function sendRequestWithFixture(Request $request, string $fixture, ?GleifApi $connector = null): Response
+{
+    $connector ??= new GleifApi;
+
+    $connector->withMockClient(new MockClient([
+        $request::class => MockResponse::fixture($fixture),
+    ]));
+
+    return $connector->send($request);
 }

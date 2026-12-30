@@ -1,0 +1,8 @@
+{
+    "statusCode": 200,
+    "headers": {
+        "content-type": "application/vnd.api+json"
+    },
+    "data": "{\"meta\":{\"goldenCopy\":{\"publishDate\":\"2026-12-30T00:00:00Z\"}},\"data\":{\"type\":\"lei-issuers\",\"id\":\"5299000J2N45DDNE4Y28\",\"attributes\":{\"lei\":\"5299000J2N45DDNE4Y28\",\"name\":\"WM Datenservice\",\"marketingName\":\"WM Datenservice\",\"website\":\"https:\\/\\/www.wm-leiportal.org\\/\",\"accreditationDate\":\"2017-04-13T00:00:00+00:00\"},\"relationships\":{\"jurisdictions\":{\"links\":{\"related\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/lei-issuers\\/5299000J2N45DDNE4Y28\\/jurisdictions\"}},\"fundJurisdictions\":{\"links\":{\"related\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/lei-issuers\\/5299000J2N45DDNE4Y28\\/fundJurisdictions\"}}},\"links\":{\"self\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/lei-issuers\\/5299000J2N45DDNE4Y28\"}}}",
+    "context": []
+}

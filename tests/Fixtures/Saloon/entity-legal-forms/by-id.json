@@ -1,0 +1,8 @@
+{
+    "statusCode": 200,
+    "headers": {
+        "content-type": "application/vnd.api+json"
+    },
+    "data": "{\"data\":{\"type\":\"entity-legal-forms\",\"id\":\"106J\",\"attributes\":{\"code\":\"106J\",\"country\":\"Belarus\",\"jurisdiction\":null,\"countryCode\":\"BY\",\"subdivisionCode\":null,\"dateCreated\":\"2020-06-10\",\"status\":\"ACTV\",\"names\":[{\"localName\":\"\\u0417\\u0430\\u043a\\u0440\\u044b\\u0442\\u0430\\u0435 \\u0430\\u043a\\u0446\\u044b\\u044f\\u043d\\u0435\\u0440\\u043d\\u0430\\u0435 \\u0442\\u0430\\u0432\\u0430\\u0440\\u044b\\u0441\\u0442\\u0432\\u0430\",\"language\":\"Belarusian\",\"languageCode\":\"be\",\"transliteratedName\":\"Zakrytae akcyyanernae tavarystva\"},{\"localName\":\"\\u0417\\u0430\\u043a\\u0440\\u044b\\u0442\\u043e\\u0435 \\u0430\\u043a\\u0446\\u0438\\u043e\\u043d\\u0435\\u0440\\u043d\\u043e\\u0435 \\u043e\\u0431\\u0449\\u0435\\u0441\\u0442\\u0432\\u043e\",\"language\":\"Russian\",\"languageCode\":\"ru\",\"transliteratedName\":\"Zakrytoe akcionernoe obshchestvo\"}]},\"links\":{\"self\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/entity-legal-forms\\/106J\"}}}",
+    "context": []
+}

@@ -1,0 +1,8 @@
+{
+    "statusCode": 200,
+    "headers": {
+        "content-type": "application/vnd.api+json"
+    },
+    "data": "{\"data\":{\"type\":\"registration-authorities\",\"id\":\"RA000001\",\"attributes\":{\"code\":\"RA000001\",\"internationalName\":\"Afghanistan Central Business Registry (Ministry of Commerce and Industries)\",\"localName\":null,\"internationalOrganizationName\":\"Afghanistan Central Business Registry (Ministry of Commerce and Industries)\",\"localOrganizationName\":null,\"website\":\"http:\\/\\/www.acbr.gov.af\\/\",\"jurisdictions\":[{\"country\":\"Afghanistan\",\"countryCode\":\"AF\",\"jurisdiction\":\"Afghanistan\"}]},\"links\":{\"self\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/registration-authorities\\/RA000001\"}}}",
+    "context": []
+}

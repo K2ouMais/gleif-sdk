@@ -81,3 +81,17 @@ it('resolves the correct endpoint and HTTP method', function (string $requestCla
         ->and($request->getMethod())
         ->toBe(Method::GET);
 })->with('gleif requests');
+
+it('url encodes resource ids', function () {
+    expect((new LeiRecordById('foo/bar?x=1'))->resolveEndpoint())
+        ->toBe('/v1/lei-records/foo%2Fbar%3Fx%3D1')
+        ->and((new RegistrationAgentById('agent id'))->resolveEndpoint())
+        ->toBe('/v1/registration-agents/agent%20id')
+        ->and((new RegionById('DE-HE'))->resolveEndpoint())
+        ->toBe('/v1/regions/DE-HE');
+});
+
+it('exposes the resource id', function () {
+    expect((new LeiRecordById('5299000J2N45DDNE4Y28'))->id())
+        ->toBe('5299000J2N45DDNE4Y28');
+});

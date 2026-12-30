@@ -4,22 +4,12 @@ declare(strict_types=1);
 
 namespace K2ouMais\Gleif\Requests\Jurisdictions;
 
-use Saloon\Enums\Method;
-use Saloon\Http\Request;
+use K2ouMais\Gleif\Requests\ByIdRequest;
 
-class JurisdictionById extends Request
+class JurisdictionById extends ByIdRequest
 {
-    protected Method $method = Method::GET;
-
-    private string $id;
-
-    public function __construct(string $id)
+    protected function endpointTemplate(): string
     {
-        $this->id = $id;
-    }
-
-    public function resolveEndpoint(): string
-    {
-        return '/v1/jurisdictions/'.$this->id;
+        return '/v1/jurisdictions/{id}';
     }
 }

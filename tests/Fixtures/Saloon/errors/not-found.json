@@ -1,0 +1,8 @@
+{
+    "statusCode": 404,
+    "headers": {
+        "content-type": "application/vnd.api+json"
+    },
+    "data": "{\"errors\":[{\"status\":\"404\",\"title\":\"Not Found\",\"detail\":\"Resource lei-records with id 00000000000000000000 does not exist.\"}]}",
+    "context": []
+}
