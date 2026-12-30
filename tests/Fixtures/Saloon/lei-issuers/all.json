@@ -1,0 +1,8 @@
+{
+    "statusCode": 200,
+    "headers": {
+        "content-type": "application/vnd.api+json"
+    },
+    "data": "{\"meta\":{\"pagination\":{\"currentPage\":1,\"perPage\":1,\"from\":1,\"to\":1,\"total\":42,\"lastPage\":42}},\"links\":{\"first\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/lei-issuers?page%5Bnumber%5D=1&page%5Bsize%5D=1\",\"next\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/lei-issuers?page%5Bnumber%5D=2&page%5Bsize%5D=1\",\"last\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/lei-issuers?page%5Bnumber%5D=42&page%5Bsize%5D=1\"},\"data\":[{\"type\":\"lei-issuers\",\"id\":\"029200067A7K6CH0H586\",\"attributes\":{\"lei\":\"029200067A7K6CH0H586\",\"name\":\"Central Securities Clearing System PLC\",\"marketingName\":\"Central Securities Clearing System plc of Nigeria\",\"website\":\"https:\\/\\/lei.cscs.ng\\/cscslei\\/cscs-lei.php\",\"accreditationDate\":\"2018-01-30T00:00:00+00:00\"},\"relationships\":{\"jurisdictions\":{\"links\":{\"related\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/lei-issuers\\/029200067A7K6CH0H586\\/jurisdictions\"}},\"fundJurisdictions\":{\"links\":{\"related\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/lei-issuers\\/029200067A7K6CH0H586\\/fundJurisdictions\"}}},\"links\":{\"self\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/lei-issuers\\/029200067A7K6CH0H586\"}}]}",
+    "context": []
+}

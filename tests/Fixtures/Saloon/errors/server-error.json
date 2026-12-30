@@ -1,0 +1,8 @@
+{
+    "statusCode": 500,
+    "headers": {
+        "content-type": "application/vnd.api+json"
+    },
+    "data": "{\"errors\":[{\"status\":\"500\",\"title\":\"Internal Server Error\",\"detail\":\"An unexpected error occurred.\"}]}",
+    "context": []
+}

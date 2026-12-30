@@ -1,0 +1,8 @@
+{
+    "statusCode": 200,
+    "headers": {
+        "content-type": "application/vnd.api+json"
+    },
+    "data": "{\"meta\":{\"goldenCopy\":{\"publishDate\":\"2026-12-30T00:00:00Z\"}},\"data\":{\"type\":\"relationship-records\",\"id\":\"549300COKYB5EGSU1838|LEI|IS_DIRECTLY_CONSOLIDATED_BY|42|8bf24b51724ce7abdbead9bd3edb873fcd92d502c13054ef3543936ad8cd8bfa|\",\"attributes\":{\"validFrom\":\"2026-08-25T08:00:00Z\",\"validTo\":null,\"relationship\":{\"startNode\":{\"id\":\"549300COKYB5EGSU1838\",\"type\":\"LEI\"},\"endNode\":{\"id\":\"549300B2Q47IR0CR5B54\",\"type\":\"LEI\"},\"type\":\"IS_DIRECTLY_CONSOLIDATED_BY\",\"status\":\"ACTIVE\",\"periods\":[{\"startDate\":\"2024-12-31T23:00:00Z\",\"endDate\":\"2025-12-30T23:00:00Z\",\"type\":\"ACCOUNTING_PERIOD\"},{\"startDate\":\"2017-10-17T22:00:00Z\",\"type\":\"RELATIONSHIP_PERIOD\"}]},\"registration\":{\"initialRegistrationDate\":\"2023-08-08T18:35:44Z\",\"lastUpdateDate\":\"2026-08-24T19:36:36Z\",\"status\":\"PUBLISHED\",\"nextRenewalDate\":\"2027-09-12T00:00:12Z\",\"managingLou\":\"529900F6BNUR3RJ2WH29\",\"corroborationLevel\":\"ENTITY_SUPPLIED_ONLY\",\"corroborationDocuments\":\"SUPPORTING_DOCUMENTS\",\"corroborationReference\":\"https:\\/\\/www.sedar.com\\/GetFile.do?lang=EN&docClass=2&issuerNo=00008104&issuerType=03&projectNo=02885641&docId=4478180\"},\"extension\":{\"deletedAt\":null}},\"relationships\":{\"start-node\":{\"links\":{\"related\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/lei-records\\/549300COKYB5EGSU1838\"}},\"end-node\":{\"links\":{\"related\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/lei-records\\/549300B2Q47IR0CR5B54\"}}}}}",
+    "context": []
+}

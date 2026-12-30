@@ -4,22 +4,12 @@ declare(strict_types=1);
 
 namespace K2ouMais\Gleif\Requests\LeiRecords\Lvl2RelationshipInformation\Parents;
 
-use Saloon\Enums\Method;
-use Saloon\Http\Request;
+use K2ouMais\Gleif\Requests\ByIdRequest;
 
-class UltimateParentLeiRecord extends Request
+class UltimateParentLeiRecord extends ByIdRequest
 {
-    protected Method $method = Method::GET;
-
-    private string $id;
-
-    public function __construct(string $id)
+    protected function endpointTemplate(): string
     {
-        $this->id = $id;
-    }
-
-    public function resolveEndpoint(): string
-    {
-        return '/v1/lei-records/'.$this->id.'/ultimate-parent';
+        return '/v1/lei-records/{id}/ultimate-parent';
     }
 }

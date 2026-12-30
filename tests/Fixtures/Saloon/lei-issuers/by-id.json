@@ -1,0 +1,8 @@
+{
+    "statusCode": 200,
+    "headers": {
+        "content-type": "application/vnd.api+json"
+    },
+    "data": "{\"data\":{\"type\":\"lei-issuers\",\"id\":\"259400L3KBYEVNHEJF55\",\"attributes\":{\"lei\":\"259400L3KBYEVNHEJF55\",\"name\":\"Krajowy Depozyt Papier\\u00f3w Warto\\u015bciowych S.A.\",\"marketingName\":\"KDPW\",\"website\":\"https:\\/\\/lei.kdpw.pl\\/\",\"accreditationDate\":\"2016-12-21T00:00:00+00:00\"},\"relationships\":{\"jurisdictions\":{\"links\":{\"related\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/lei-issuers\\/259400L3KBYEVNHEJF55\\/jurisdictions\"}},\"fundJurisdictions\":{\"links\":{\"related\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/lei-issuers\\/259400L3KBYEVNHEJF55\\/fundJurisdictions\"}}},\"links\":{\"self\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/lei-issuers\\/259400L3KBYEVNHEJF55\"}}}",
+    "context": []
+}

@@ -1,0 +1,8 @@
+{
+    "statusCode": 200,
+    "headers": {
+        "content-type": "application/vnd.api+json"
+    },
+    "data": "{\"data\":{\"type\":\"regions\",\"id\":\"DE-HE\",\"attributes\":{\"code\":\"DE-HE\",\"name\":null,\"names\":[{\"language\":\"de\",\"name\":\"Hessen\"}]},\"links\":{\"self\":\"https:\\/\\/api.gleif.org\\/api\\/v1\\/regions\\/DE-HE\"}}}",
+    "context": []
+}

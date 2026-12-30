@@ -1,0 +1,9 @@
+{
+    "statusCode": 429,
+    "headers": {
+        "content-type": "application/vnd.api+json",
+        "retry-after": "0"
+    },
+    "data": "{\"errors\":[{\"status\":\"429\",\"title\":\"Too Many Requests\",\"detail\":\"Rate limit exceeded.\"}]}",
+    "context": []
+}

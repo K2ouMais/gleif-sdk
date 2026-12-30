@@ -1,8 +1,8 @@
 {
     "name": "k2oumais/gleif-sdk",
-    "description": "A GLEIF-SDK for PHP, built with Saloon v4",
+    "description": "A Laravel SDK for the GLEIF API, built with Saloon v4",
     "keywords": [
-        "K2ouMais",
+        "k2oumais",
         "laravel",
         "gleif",
         "gleif-sdk",
@@ -19,18 +19,18 @@
         }
     ],
     "require": {
-        "php": "^8.4",
-        "illuminate/contracts": "^13.0",
-        "illuminate/support": "^13.0",
+        "php": "^8.3",
+        "illuminate/contracts": "^12.0 || ^13.0",
+        "illuminate/support": "^12.0 || ^13.0",
         "saloonphp/saloon": "^4.0",
         "spatie/laravel-package-tools": "^1.93"
     },
     "require-dev": {
         "larastan/larastan": "^3.16",
         "laravel/pint": "^1.32",
-        "orchestra/testbench": "^11.0",
-        "pestphp/pest": "^5.4",
-        "pestphp/pest-plugin-laravel": "^5.0"
+        "orchestra/testbench": "^10.0 || ^11.0",
+        "pestphp/pest": "^4.7 || ^5.0",
+        "pestphp/pest-plugin-laravel": "^4.1 || ^5.0"
     },
     "autoload": {
         "psr-4": {
@@ -55,8 +55,7 @@
     "config": {
         "sort-packages": true,
         "allow-plugins": {
-            "pestphp/pest-plugin": true,
-            "phpstan/extension-installer": true
+            "pestphp/pest-plugin": true
         }
     },
     "extra": {
@@ -68,6 +67,10 @@
                 "Gleif": "K2ouMais\\Gleif\\Facades\\Gleif"
             }
         }
+    },
+    "support": {
+        "issues": "https://github.com/K2ouMais/gleif-sdk/issues",
+        "source": "https://github.com/K2ouMais/gleif-sdk"
     },
     "prefer-stable": true
 }
